@@ -10,12 +10,10 @@ public class ActivityPanel : MonoBehaviour
     public Button selectButton;
 
     void Start()
-    {
-        nameText.text = activity.activityName;
-        statsText.text = FormatStats();
-        selectButton.onClick.AddListener(() =>
-            ActivityManager.Instance.SelectActivity(activity));
-    }
+{
+    selectButton.onClick.AddListener(() =>
+        ActivityManager.Instance.SelectActivity(activity));
+}
 
     string FormatStats()
     {
@@ -28,4 +26,11 @@ public class ActivityPanel : MonoBehaviour
             s += (activity.moneyChange > 0 ? "+" : "") + activity.moneyChange + " ฿\n";
         return s;
     }
+
+    public void SetActivity(ActivityData data)
+ {
+    activity = data;
+    nameText.text = activity.activityName;
+    statsText.text = FormatStats();
+ }
 }

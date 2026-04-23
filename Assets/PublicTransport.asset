@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0c5f2dd861a04f649b5430c7cc73ada, type: 3}
   m_Name: PublicTransport
   m_EditorClassIdentifier: Assembly-CSharp::ActivityData
-  activityName: 
+  activityName: Publictrans
   description: 
   icon: {fileID: 0}
   timeOfDay: 

@@ -34,4 +34,6 @@ public class ActivityManager : MonoBehaviour
             + " | พลังงาน: " + PlayerData.Instance.energy
             + " | คาร์บอน: " + PlayerData.Instance.carbon);
     }
+
+    
 }
