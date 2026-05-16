@@ -53,10 +53,4 @@ public class TabManager : MonoBehaviour
         }
     }
 
-    public void SetActivity(ActivityData data)
-    {
-    activity = data;
-    nameText.text = data.activityName;
-    statsText.text = FormatStats();
-    }
 }
